@@ -1,4 +1,4 @@
-# Migrate
+# Copy
 
 ## About
 This tools enables migrating data from one database to another (even on different servers). The options available for this tool includes full database copy (collection by collection), copy from a list of collections or copy collections whose name matches a certain mask.
